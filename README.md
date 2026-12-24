@@ -1,6 +1,6 @@
 # Guitar Loop Pedal
 
-A guitar looper built from scratch on the Electrosmith Daisy Seed: custom analog front end, C++ firmware, and a Python model used to test the loop logic.
+A guitar looper built from scratch on the Daisy Seed3: custom analog front end, C++ firmware, and a Python model used to test the loop logic.
 
 ## Spec (v1)
 - 2 footswitches. FS1: tap cycles record / play / overdub. FS2: tap = stop, double-tap = undo/redo, hold = clear.
